@@ -1,0 +1,31 @@
+configuration,learning rate,activation,architecture,best validation accuracy,test accuracy,epochs to converge,observations
+baseline_sigmoid_lr0.01_4-8-6-3,0.0100,sigmoid,4-8-6-3,0.9091,1.0000,1000,Required sigmoid network at learning rate 0.01: every test sample was classified correctly; validation was still improving at epoch 1000.
+sigmoid_lr0.001_4-8-6-3,0.0010,sigmoid,4-8-6-3,0.7727,0.7391,1000,"Sigmoid units at learning rate 0.001: test accuracy 73.9%, below the 90% target; validation was still improving at epoch 1000."
+sigmoid_lr0.1_4-8-6-3,0.1000,sigmoid,4-8-6-3,0.9091,1.0000,162,"Sigmoid units at learning rate 0.1: every test sample was classified correctly; best validation epoch 162, early stop at epoch 312."
+relu_lr0.001_4-8-6-3,0.0010,relu,4-8-6-3,0.9091,0.9130,1000,ReLU units at learning rate 0.001: test accuracy 91.3%; validation was still improving at epoch 1000.
+relu_lr0.01_4-8-6-3,0.0100,relu,4-8-6-3,0.9545,1.0000,300,"ReLU units at learning rate 0.01: every test sample was classified correctly; best validation epoch 300, early stop at epoch 450."
+relu_lr0.1_4-8-6-3,0.1000,relu,4-8-6-3,0.9545,1.0000,49,"ReLU units at learning rate 0.1: every test sample was classified correctly; best validation epoch 49, early stop at epoch 199."
+tanh_lr0.001_4-8-6-3,0.0010,tanh,4-8-6-3,0.9091,0.8696,1000,"Tanh units at learning rate 0.001: test accuracy 87.0%, below the 90% target; validation was still improving at epoch 1000."
+tanh_lr0.01_4-8-6-3,0.0100,tanh,4-8-6-3,0.9091,1.0000,407,"Tanh units at learning rate 0.01: every test sample was classified correctly; best validation epoch 407, early stop at epoch 557."
+tanh_lr0.1_4-8-6-3,0.1000,tanh,4-8-6-3,0.9545,1.0000,35,"Tanh units at learning rate 0.1: every test sample was classified correctly; best validation epoch 35, early stop at epoch 185."
+sigmoid_lr0.001_4-4-3,0.0010,sigmoid,4-4-3,0.8182,0.6957,1000,"Single hidden layer of 4 sigmoid units: test accuracy 69.6%, below the 90% target; validation was still improving at epoch 1000."
+sigmoid_lr0.01_4-4-3,0.0100,sigmoid,4-4-3,0.9091,0.8696,894,"Single hidden layer of 4 sigmoid units: test accuracy 87.0%, below the 90% target; validation was still improving at epoch 1000."
+sigmoid_lr0.1_4-4-3,0.1000,sigmoid,4-4-3,0.9091,0.8696,90,"Single hidden layer of 4 sigmoid units: test accuracy 87.0%, below the 90% target; best validation epoch 90, early stop at epoch 240."
+relu_lr0.001_4-4-3,0.0010,relu,4-4-3,0.8636,0.7826,1000,"Single hidden layer of 4 ReLU units: test accuracy 78.3%, below the 90% target; validation was still improving at epoch 1000."
+relu_lr0.01_4-4-3,0.0100,relu,4-4-3,0.9091,0.9565,462,"Single hidden layer of 4 ReLU units: test accuracy 95.7%; best validation epoch 462, early stop at epoch 612."
+relu_lr0.1_4-4-3,0.1000,relu,4-4-3,0.9091,1.0000,50,"Single hidden layer of 4 ReLU units: every test sample was classified correctly; best validation epoch 50, early stop at epoch 200."
+tanh_lr0.001_4-4-3,0.0010,tanh,4-4-3,0.8636,0.6957,1000,"Single hidden layer of 4 tanh units: test accuracy 69.6%, below the 90% target; validation was still improving at epoch 1000."
+tanh_lr0.01_4-4-3,0.0100,tanh,4-4-3,0.8636,0.9565,854,Single hidden layer of 4 tanh units: test accuracy 95.7%; validation was still improving at epoch 1000.
+tanh_lr0.1_4-4-3,0.1000,tanh,4-4-3,0.9091,0.9130,184,"Single hidden layer of 4 tanh units: test accuracy 91.3%; best validation epoch 184, early stop at epoch 334."
+sigmoid_lr0.001_4-16-12-8-3,0.0010,sigmoid,4-16-12-8-3,0.8182,0.6957,954,"Hidden layers 16-12-8 with sigmoid: test accuracy 69.6%, below the 90% target; validation was still improving at epoch 1000."
+sigmoid_lr0.01_4-16-12-8-3,0.0100,sigmoid,4-16-12-8-3,0.9091,0.9130,310,"Hidden layers 16-12-8 with sigmoid: test accuracy 91.3%; best validation epoch 310, early stop at epoch 460."
+sigmoid_lr0.1_4-16-12-8-3,0.1000,sigmoid,4-16-12-8-3,0.9545,1.0000,214,"Hidden layers 16-12-8 with sigmoid: every test sample was classified correctly; best validation epoch 214, early stop at epoch 364."
+relu_lr0.001_4-16-12-8-3,0.0010,relu,4-16-12-8-3,0.9091,0.7391,177,"Hidden layers 16-12-8 with ReLU: test accuracy 73.9%, below the 90% target; best validation epoch 177, early stop at epoch 327."
+relu_lr0.01_4-16-12-8-3,0.0100,relu,4-16-12-8-3,0.9091,1.0000,144,"Hidden layers 16-12-8 with ReLU: every test sample was classified correctly; best validation epoch 144, early stop at epoch 294."
+relu_lr0.1_4-16-12-8-3,0.1000,relu,4-16-12-8-3,0.9545,1.0000,50,"Hidden layers 16-12-8 with ReLU: every test sample was classified correctly; best validation epoch 50, early stop at epoch 200."
+tanh_lr0.001_4-16-12-8-3,0.0010,tanh,4-16-12-8-3,0.9091,1.0000,713,"Hidden layers 16-12-8 with tanh: every test sample was classified correctly; best validation epoch 713, early stop at epoch 863."
+tanh_lr0.01_4-16-12-8-3,0.0100,tanh,4-16-12-8-3,0.9091,1.0000,71,"Hidden layers 16-12-8 with tanh: every test sample was classified correctly; best validation epoch 71, early stop at epoch 221."
+tanh_lr0.1_4-16-12-8-3,0.1000,tanh,4-16-12-8-3,0.9545,1.0000,25,"Hidden layers 16-12-8 with tanh: every test sample was classified correctly; best validation epoch 25, early stop at epoch 175."
+bonus_l2_0.01_sigmoid_lr0.01_4-8-6-3,0.0100,sigmoid,4-8-6-3,0.9091,1.0000,1000,Required network with L2 penalty 0.01: every test sample was classified correctly; validation was still improving at epoch 1000.
+bonus_momentum_0.9_sigmoid_lr0.01_4-8-6-3,0.0100,sigmoid,4-8-6-3,0.9091,1.0000,163,"Required network with momentum 0.9: every test sample was classified correctly; best validation epoch 163, early stop at epoch 313."
+sklearn_MLPClassifier_4-8-6-3,0.0100,sigmoid,4-8-6-3,0.8636,0.9130,1000,"Same split, scaling, 4-8-6-3 architecture, SGD, and batch size. sklearn uses Glorot uniform initialization and its own shuffle."
